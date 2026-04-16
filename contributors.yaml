@@ -28,3 +28,10 @@ contributors:
 # 7. Create a Pull Request
 
 # Add your entry here:
+-  name: "Farhan Fandamen"
+    github: "DamenFandam"
+    role: "Student"
+    batch: "19" 
+    skills: ["reactJS", "JavaScript", "tailwind"]
+    favorite_language: "JavaScript"
+    joined_date: "2025-12-20"
